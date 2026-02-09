@@ -1,0 +1,7 @@
+venv/
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.zip
+terraform.exe
+__pycache__/
